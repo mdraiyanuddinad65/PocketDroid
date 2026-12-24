@@ -6,7 +6,7 @@
 
 **Run Android apps and install APK files on your Windows PC or laptop, in a clean phone-shaped window.**
 
-[**Download for Windows**](https://github.com/mdraiyanuddinad65/PocketDroid/releases/latest/download/PocketDroid-Setup.exe) · [All releases](https://github.com/mdraiyanuddinad65/PocketDroid/releases) · [FAQ](#frequently-asked-questions) · [বাংলা](#বাংলা)
+[**Download for Windows**](https://github.com/mdraiyanuddinad65/PocketDroid/releases/latest/download/PocketDroid-Setup.exe) · [Website](https://mdraiyanuddinad65.github.io/PocketDroid/) · [All releases](https://github.com/mdraiyanuddinad65/PocketDroid/releases) · [FAQ](#frequently-asked-questions) · [বাংলা](#বাংলা)
 
 </div>
 

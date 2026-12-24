@@ -12,6 +12,7 @@
 
 ## Links
 
+- [Website](https://mdraiyanuddinad65.github.io/PocketDroid/): overview, install steps, requirements and FAQ
 - [Download](https://github.com/mdraiyanuddinad65/PocketDroid/releases/latest/download/PocketDroid-Setup.exe): Windows installer, 109 MB
 - [README](https://github.com/mdraiyanuddinad65/PocketDroid#readme): features, install steps, requirements and FAQ
 - [Releases](https://github.com/mdraiyanuddinad65/PocketDroid/releases): versions and SHA-256 checksums
