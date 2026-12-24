@@ -1,0 +1,18 @@
+# PocketDroid
+
+> PocketDroid is a free, lightweight Android emulator for Windows 10 and Windows 11 (64-bit, Intel or AMD). It runs Android 11 with the Google Play Store in a phone-shaped window and installs APK files by drag and drop.
+
+- Latest version: 1.0.3
+- Price: free
+- Supported app files: .apk, .apks, .xapk, .apkm
+- App types: x86, x86-64, 32-bit ARM, 64-bit ARM
+- Requirements: 8 GB memory, 12 GB free storage, virtualization turned on (Windows Hypervisor Platform), internet for the first setup (about 1.9 GB from Google)
+- Not supported: macOS, Linux, Windows on ARM, key mapping, macros, several phones at once
+- Privacy: no PocketDroid account, no ads or tracking of its own
+
+## Links
+
+- [Download](https://github.com/mdraiyanuddinad65/PocketDroid/releases/latest/download/PocketDroid-Setup.exe): Windows installer, 109 MB
+- [README](https://github.com/mdraiyanuddinad65/PocketDroid#readme): features, install steps, requirements and FAQ
+- [Releases](https://github.com/mdraiyanuddinad65/PocketDroid/releases): versions and SHA-256 checksums
+- [Issues](https://github.com/mdraiyanuddinad65/PocketDroid/issues): help and bug reports
